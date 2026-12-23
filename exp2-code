@@ -1,0 +1,23 @@
+import re
+
+mobiles = ["9876543210", "5123456789"]
+customers = ["CUST1025", "CUST123"]
+
+mobile_pattern = r'^[6-9][0-9]{9}$'
+id_pattern = r'^CUST[0-9]{4}$'
+
+print("Mobile Number Validation")
+
+for number in mobiles:
+    if re.fullmatch(mobile_pattern, number):
+        print(number, "- Valid")
+    else:
+        print(number, "- Invalid")
+
+print("Customer ID Validation")
+
+for customer in customers:
+    if re.fullmatch(id_pattern, customer):
+        print(customer, "- Valid")
+    else:
+        print(customer, "- Invalid")
